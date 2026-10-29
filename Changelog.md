@@ -1,6 +1,50 @@
 # Changelog
 
-Development build **2026.10.29-boss-defeat**, protocol 38. These entries describe the feature-branch source; the public playtest remains an earlier protocol-4 deployment.
+Development build **2026.10.29-medic-recovery**, protocol 40. These entries describe the feature-branch source; the public playtest remains an earlier protocol-4 deployment.
+
+## 2026-10-29 — Distinct Medic revivals and clear difficulty recovery rules
+
+### Medic has a recovery role in Solo and teams
+
+- Revival health depends on the rescuer. Medic returns players at full health plus a non-stacking shield worth 20% of the revived player’s maximum health on Baby, 75% health on Easy, 45% on Normal, 30% on Hard and exactly 1 HP on Insane. Other classes retain Baby 100%, Easy 50% and Normal 25%, with no revives on Hard or Insane. Hellish forbids every combat revival, including Medic abilities and injected old supplies.
+- Medic can spend a self-revival charge in a team as well as Solo. The base allowance is one per encounter; purchased extra-charge effects still apply. Self-revival needs a complete two-second channel, resets when released and consumes one charge on success. An all-downed team stays in the fight only while someone actually has an eligible recovery. Ordinary classes keep Solo-only self-revival. The next fight resets the allowance.
+
+### Difficulty reduces passive regeneration for every class
+
+- Hard reduces passive HP regeneration by 25%; Insane by 50%; Hellish disables it. Baby, Easy and Normal retain their existing rates. Deliberate healing abilities and consumables remain separate and retain their existing difficulty healing modifiers. Medic does not receive a special exemption from regeneration penalties.
+- Difficulty cards state the ordinary and Medic revival values and regeneration penalty. Downed players receive an accurate self-recovery or wait-for-a-teammate/Medic message, with remaining self-revival charges synchronized to both peers. Revive-kit availability and descriptions match the current class and difficulty, including literal 1 HP on Insane.
+
+### One personal shield limit
+
+- Personal shields now share one combined capacity across starting shields, ability shields and armor plates: Baby/Easy/Normal 100% of maximum health, Hard 75%, Insane 50%, Hellish 0, rounded down. Excess shield cannot absorb damage. Hellish cannot buy or consume shield items; deployed walls remain physical cover. The HUD shows current shield/capacity. Future Tank/Heavy cap upgrades and selective attack blocking are recorded separately and are not implemented.
+- Base starting shield is recalculated each fight from the difficulty-adjusted capacity: Heavy 50%, Tank 100%, Soldier 15%, all other classes 0. Hellish gives everyone0. Existing starting-shield mutation bonuses can fill remaining capacity, and all sources respect the same cap. This adds no new branch or maximum-shield upgrade.
+
+### Current review boundaries
+
+- Protocol40 requires a matching backend. Exact known protocol39 local Practice saves keep their map choice and progress; trusted online checkpoints remain strict. The preceding 0feaf34 map/lobby checkpoint passed 795 software checks. Its map artwork, stable map choice, five-second defeat moment and waiting-room changes are included in this build.
+- These are starting balance values under the player’s requested policy. Automated rule/network checks do not establish final class balance, human combat readability, native-language quality, sound or physical-device acceptance. Earlier previews, original art and failed evidence are preserved.
+
+## 2026-10-29 — Clear waiting rooms, stable map choices and painted arenas
+
+### Give each boss clear time to finish
+
+- The Boss defeated moment now lasts five seconds and plays a clear sound cue once. Fifteen authored falls and fifty-one final poses retain their existing coverage. Full voting time, combat scores and once-only rewards remain.
+- The active map now stays in place through the fall and every intermission, until the next encounter actually begins. This fixes the floor changing underneath a fallen boss. The defeated boss keeps its authority position.
+
+### Choose a map and know what happens next
+
+- An explicitly selected map stays fixed for the whole run, including the optional extra fight. Random map for this run picks once; Random map each fight picks on deployment and may repeat. These choices survive saves and remain synchronized online.
+- All thirty-six map/difficulty combinations receive painted cover matching their actual collision rectangles. Baby’s additional props no longer sit inside flat outlined blocks. Hellish lava uses stone-and-ember art with its existing warning and damage timing. Five maps gain themed painted surroundings; the original readable floors and all physical footprints remain.
+
+### Meet the team before the run
+
+- Public and private rooms open a Waiting room with player names, classes, connection status, host marking, chosen rules and a copyable room code. Prepare equipment is a separate tab. The host alone presses Start run; guests can prepare while waiting. Solo preparation has a clear equipment heading.
+- Both public and private room codes work during play. Room code opens a small disclosure with copy support and a manual-copy fallback. Opening it blocks gameplay input; online simulation keeps running under the existing notice.
+
+### Compatibility and review
+
+- Protocol39 requires a matching backend. Exact known protocol38 local Practice saves migrate with the originally chosen map, while online checkpoints remain strict. Existing controls, chat placement and toggle, and Pause labels remain.
+- Native art, alpha, packing and geometry checks and a thirty-six-layout static composition review are separate from browser, human, device, language and listening acceptance. Earlier candidates and their evidence remain preserved. Chat delivery confirmation is a separate follow-up.
 
 ## 2026-10-29 — Let each boss defeat finish before the next choices
 

@@ -1,6 +1,6 @@
 # Development progress
 
-Updated 2026-10-29 for **2026.10.29-boss-defeat**. These counts track specific requested passes; they do not imply that earlier playable content is absent. The game is still in development.
+Updated 2026-10-29 for **2026.10.29-medic-recovery**. These counts track specific requested passes; they do not imply that earlier playable content is absent. The game is still in development.
 
 66 playable identities: 65 ordinary and 1 secret. Three ordinary bosses in every one of fifty subtiers requires 150 ordinary identities, plus secrets; 85 additional ordinary bosses remain.
 
@@ -22,6 +22,7 @@ Updated 2026-10-29 for **2026.10.29-boss-defeat**. These counts track specific r
 
 ## Latest human feedback
 
+- 5231: the defeat scene looks fine, but a possible boss/map shift, short duration, missing sound, changing selected maps, misleading Room settings title and an unclear multiplayer waiting stage were reported. The user also asks that all36map/difficulty combinations look polished, particularly Baby cover. Five-second pacing, fixed/random maps, waiting room and artwork need fresh human comparison.
 - 5229: both C toggle and action-row overlap are fixed. Follow-up request: let the boss falling animation play and show Boss defeated before the next round; abrupt transitions feel anticlimactic. Asset audit finds fifteen full falls and fifty-one final poses, not sixty-six full falling sequences.
 - 5227: added menu space is useful, but upgrades overlap Start run/Leave room. C opens chat but cannot close it. Fix both while preserving the accepted placement, expanded space, removed notice and unchanged pause behavior.
 - Human 5215: full home artwork and shop are clearer overall, especially the shop; the direct headline is also liked. This is limited positive menu feedback, not whole-boss acceptance. The user requests a plain New here? prompt, sensible Tutorial/Join icons, mode information instead of a map, testing-only development details, shared public/testing polish and six unique difficulty icons. Plain words and familiar symbols take priority; more poetic language can wait for possible post-contest story/lore. Clear Choices implements this interface follow-up; new rendered/human/native-language/device comparison remains open.
@@ -53,10 +54,13 @@ Updated 2026-10-29 for **2026.10.29-boss-defeat**. These counts track specific r
 - Phase transitions still felt subtle, and Brutal looked and played too similarly. The latest phase-cue, red treatment and extra-sequence implementation awaits another human check.
 - Music was acceptable but could be a little more intense. A quiet tempo-aligned percussion layer now responds to phase and Brutal; human listening review remains open.
 - Earlier map bullets and warnings were readable on Normal with Hollow Constable. This is limited evidence, not full map/device acceptance.
+- Personal shields now share one combined capacity across starting shields, ability shields and armor plates: Baby/Easy/Normal 100% of maximum health, Hard 75%, Insane 50%, Hellish 0, rounded down. Excess shield cannot absorb damage. Hellish cannot buy or consume shield items; deployed walls remain physical cover. The HUD shows current shield/capacity. Future Tank/Heavy cap upgrades and selective attack blocking are recorded separately and are not implemented.
+- Base starting shield is recalculated each fight from the difficulty-adjusted capacity: Heavy 50%, Tank 100%, Soldier 15%, all other classes 0. Hellish gives everyone0. Existing starting-shield mutation bonuses can fill remaining capacity, and all sources respect the same cap. This adds no new branch or maximum-shield upgrade.
+- Current Medic recovery, shared shield capacity and class starting-shield implementation passes191focused checks, including actual seven-client ability replication and all42class/difficulty starting values. Full source validation and current browser/human balance acceptance remain pending. Future shield-cap branches and selective blocking are recorded only.
 
 ## Remaining release work
 
-- Continue public polish and coordinated release preparation. Human feedback on preview 5229 confirms the C toggle and clear Start/Leave actions. The latest request adds a shared two-second Boss defeated moment before intermission/results, showing the fifteen existing falls and fifty-one final poses. Remaining fall time survives saves. Track software evidence separately from human/rendered acceptance and incomplete falling-art production.
+- Continue public polish and coordinated release preparation. Latest feedback on5231 accepts the basic defeat scene but asks for a longer beat/sound, stable chosen maps with two random options, a clear waiting room/equipment heading, room-code access and polished art in all36map/difficulty combinations. The current room-lobby follow-up implements these; new human/rendered/listening acceptance remains open. Chat delivery feedback remains a separate follow-up.
 - Review Alchemist Crazed distillation columns, route warnings, coolant condensation and final reflux in the next matching frozen preview. The shared earned-SP General mobility branch remains deferred during public polish.
 - Review shared phase-attack continuity in the next matching frozen preview; software checks are separate from rendered/human/device/final balance acceptance.
 - Review Bellringer Standard calibration and the new Brutal/Crazed return-chain decision in the next exact-source frozen preview; fixed grade3- remains.
@@ -70,6 +74,7 @@ Updated 2026-10-29 for **2026.10.29-boss-defeat**. These counts track specific r
 - Verify active 8/16/50-player mixed progression, WAN and full progression endurance; current headless and scoped local evidence is separate.
 - Deploy and independently accept shared hosted global rankings and durable recovery. Current public authorities implement persistent server-scoped team records with exact scoring and real-network/restart evidence. Shared storage ownership, participant recovery credentials, entropy recovery histories and hosted acceptance remain open.
 - Prepare and verify a new coordinated Windows/browser release with a matching backend; existing immutable Windows and older public builds remain separate.
+- Player clarified Medic exceptions: Hard30% revival, Insane1HP, Hellish none; explicit lower values are Normal45%, Easy75%, Baby full health+20%shield. The authority, both audiences and fifteen-locale UI implement finite team/Solo Medic recovery and all-class passive regeneration penalties of25/50/100% on Hard/Insane/Hellish. Focused64software checks pass. Full verification and human balance/readability/listening acceptance remain pending; map/lobby source0feaf34 is preserved.
 
 ## Count definitions
 
