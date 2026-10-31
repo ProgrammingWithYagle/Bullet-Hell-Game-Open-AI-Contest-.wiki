@@ -1,6 +1,28 @@
 # Changelog
 
-Development build **2026.10.30-shared-network**, protocol 43. These entries describe the feature-branch source; the public playtest remains an earlier protocol-4 deployment.
+Development build **2026.10.30-shared-network**, protocol 43. The current contest Site uses protocol43; the older Site under the other account is a separate historical publication.
+
+## 2026-10-31 — Cleaner fight controls
+
+### Consistent screen layout
+
+- Abilities, supplies and touch buttons now share one bottom panel with consistent spacing.
+- Room Code sits with the other corner controls. Opening the code keeps those buttons in place.
+- Chat lines up with the status panel, and long team lists scroll inside their own box.
+- Settings can keep equipment and abilities together or show them in separate panels. Your choice is saved.
+- Each map fills small windows more closely while keeping its characters inside the view. The framing stays fixed between fights on the same map.
+
+## 2026-10-30 — Browser sizing and boss music
+
+### Fit the window
+
+- The arena camera fits the available window without stretching. Complete boss and survivor artwork stays visible, and aiming follows window and orientation changes.
+- The boss name and health bar stay centered independently of encounter text and host buttons. Smaller windows give the nameplate its own centered row.
+
+### Boss music across browsers
+
+- Music can change from equipment selection to each boss theme when the browser lacks the audio hold method. Compatible browsers retain the existing crossfade.
+- Game rules, protocol43 and the hosted eight-player capacity are unchanged.
 
 ## 2026-10-30 — Clearer equipment and easier group joins
 

@@ -2,9 +2,11 @@
 
 ## Public contest version
 
-[Play Grave Accord](https://grave-accord.yigallin0423.chatgpt.site/). Published October30,2026 as public Site version1, build2026.10.30-shared-network/protocol43. The game source is71fc34c; its matching server at https://grave-accord-contest.onrender.com supports public/private rooms, codes/passwords, chat, host controls and server records. The Free-host cap is eight players and one room. Its local SQLite data is lost on sleep/restart/redeploy; durable global records remain future work. Testing tools are not published. The older Site and Windows download remain separate.
+[Play Grave Accord](https://grave-accord.yigallin0423.chatgpt.site/). Public Site **version4** uses game source366c12d (build2026.10.30-shared-network/protocol43). Settings can keep equipment and abilities together or in separate panels, with a saved choice. Testing and public share the same game fixes; testing tools remain local.
 
-The source passes943local tests and both exact-source CI jobs. Actual hosted room/password/chat/host/record smoke passes. Current rendered, device, native-language, listening, balance and full endurance acceptance remain open. [Handoff and exact evidence](https://github.com/ProgrammingWithYagle/Bullet-Hell-Game-Open-AI-Contest-/tree/feat/first-playable-loop/handoff/contest-checkpoint-2026-10-30).
+The complete local gate and [exact-source CI](https://github.com/ProgrammingWithYagle/Bullet-Hell-Game-Open-AI-Contest-/actions/runs/41228803719) pass956 tests. Both local audiences pass52 served-file and real two-client room/chat/host checks; the public Site passes35 HTTP/hash/MIME checks. The user confirmed the layout choice at their resolution and the Firefox boss header fix, and said boss music seems fixed. Portrait arena presentation remains deferred. These results do not certify every browser, device, listening condition or balance scenario. [Current handoff and evidence](https://github.com/ProgrammingWithYagle/Bullet-Hell-Game-Open-AI-Contest-/blob/feat/first-playable-loop/handoff/NEXT_CHAT.md).
+
+The compatible Free server remains source71fc34c at https://grave-accord-contest.onrender.com with eight total slots, one room and ephemeral SQLite records. The older account's Site and Windows downloads are separate.
 
 ![Grave Accord cover](https://raw.githubusercontent.com/wiki/ProgrammingWithYagle/Bullet-Hell-Game-Open-AI-Contest-/images/cover.jpg)
 
